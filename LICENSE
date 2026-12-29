@@ -1,0 +1,6 @@
+data/binance-delistings.csv and every figure worked out from prices: free for your own work and research, not for commercial use. Please name TickListing and link to https://ticklisting.com. The prices behind it are public market data of Binance and others.
+
+The list of the posts themselves, with their time and link, is published in github.com/ticklisting/crypto-exchange-listings under the Creative Commons Attribution 4.0 International License:
+https://creativecommons.org/licenses/by/4.0/
+
+update.py and common.py may be used by anybody for anything.
