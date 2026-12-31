@@ -22,7 +22,7 @@ The 38 spot coins whose post our own detector saw:
 | 10 seconds | 12.6% lower | 9.3% lower |
 | 1 minute | 14.6% lower | 11.0% lower |
 
-All 86 coins of Binance's delisting posts from 2025-12-29 to 2026-12-29, contracts on Binance futures included: 10.7% lower within 1 minute.
+All 86 coins of Binance's delisting posts from 2025-12-31 to 2026-12-31, contracts on Binance futures included: 10.7% lower within 1 minute.
 <!-- /numbers -->
 
 "Lowest price until then" is a price somebody sold at, not one everybody could get. The right-hand column is where the price stood at that moment: some coins recover a part of the first fall. [The same question on our site, with the biggest falls](https://ticklisting.com/answers/binance-delisting-price/)
